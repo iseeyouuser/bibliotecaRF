@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BibliotecaRF</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reset.css">
+</head>
+
+<body>
+    <header>
+        <h1 id="titulo">Biblioteca Regente Feijó</h1>
+        <a href="index.htm" id="Binicio">Início</a>
+        <button id="Blogin">Login</button>
+        <a href="emprestados.html" id="Bemprestado">Emprestados</a>
+    </header>
+
+    <div class="search">
+        <label for="searchInput">
+            <span class="material-symbols-outlined">
+                search
+            </span>
+        </label>
+
+        <input type="text" id="searchInput" placeholder="Pesquisar">
+    </div>
+
+    <div class="card-container"></div>
+
+    <div id="box-login" class="box-login">
+        <p>Olá!!</p>
+    </div>
+
+    <h1 id="botoesmenu" onclick="clickMenu()">Gêneros</h1>
+    <img id="imgmenu" onclick="clickMenu()" src="hamburger.png" alt="menu">
+
+    <menu id="itens">
+        <div class="Gstyle">
+            <a href="acao.html" id="acao">Ação</a>
+            <a href="aventura.html" id="aventura">Aventura</a>
+            <a href="romance.html" id="romance">Romance</a>
+            <a href="fantasia.html" id="fantasia">Fantasia</a>
+            <a href="ficcao-cientifica.html" id="ficcao-cientifica">Ficção Científica</a>
+            <a href="terror.html" id="terror">Terror</a>
+            <a href="suspense.html" id="suspense">Suspense</a>
+            <a href="misterio.html" id="misterio">Mistério</a>
+            <a href="drama.html" id="drama">Drama</a>
+            <a href="comedia.html" id="comedia">Comédia</a>
+            <a href="distopia.html" id="distopia">Distopia</a>
+            <a href="ficcao-historica.html" id="ficcao-historica">Ficção Histórica</a>
+            <a href="policial.html" id="policial">Policial</a>
+            <a href="thriller.html" id="thriller">Thriller</a>
+            <a href="sobrenatural.html" id="sobrenatural">Sobrenatural</a>
+            <a href="poesia.html" id="poesia">Poesia</a>
+            <a href="biografia.html" id="biografia">Biografia</a>
+            <a href="autoajuda.html" id="autoajuda">Autoajuda</a>
+            <a href="filosofia.html" id="filosofia">Filosofia</a>
+            <a href="historia.html" id="historia">História</a>
+            <a href="psicologia.html" id="psicologia">Psicologia</a>
+            <a href="negocios.html" id="negocios">Negócios</a>
+            <a href="hq.html" id="hq">HQ / Graphic Novel</a>
+            <a href="infantil.html" id="infantil">Infantil</a>
+            <a href="juvenil.html" id="juvenil">Juvenil</a>
+        </div>
+    </menu>
+
+    <div class="container text-center">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <a href="">
+                        <img src="teste" class="d-block w-100" alt="Imagem 1">
+                    </a>
+                </div>
+
+                <div class="carousel-item">
+                    <a href="">
+                        <img src="" class="d-block w-100" alt="Imagem 2">
+                    </a>
+                </div>
+
+                <div class="carousel-item">
+                    <a href="">
+                        <img src="" class="d-block w-100" alt="Imagem 3">
+                    </a>
+                </div>
+
+                <div class="carousel-item">
+                    <a href="">
+                        <img src="" class="d-block w-100" alt="Imagem 4">
+                    </a>
+                </div>
+
+                <div class="carousel-item">
+                    <a href="">
+                        <img src="" class="d-block w-100" alt="Imagem 5">
+                    </a>
+                </div>
+
+                <div class="carousel-item">
+                    <a href="">
+                        <img src="" class="d-block w-100" alt="Imagem 6">
+                    </a>
+                </div>
+
+                <div class="carousel-item">
+                    <a href="">
+                        <img src="" class="d-block w-100" alt="Imagem 7">
+                    </a>
+                </div>
+
+                <div class="carousel-item">
+                    <a href="">
+                        <img src="" class="d-block w-100" alt="Imagem 8">
+                    </a>
+                </div>
+
+                <div class="carousel-item">
+                    <a href="">
+                        <img src="" class="d-block w-100" alt="Imagem 9">
+                    </a>
+                </div>
+
+                <div class="carousel-item">
+                    <a href="">
+                        <img src="" class="d-block w-100" alt="Imagem 10">
+                    </a>
+                </div>
+
+                <div class="carousel-item">
+                    <a href="">
+                        <img src="" class="d-block w-100" alt="Imagem 11">
+                    </a>
+                </div>
+
+                <div class="carousel-item">
+                    <a href="">
+                        <img src="" class="d-block w-100" alt="Imagem 12">
+                    </a>
+                </div>
+
+            </div>
+
+            <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </div>
+    <footer id="rodape">
+        <p id="escritoroda">&copy; 2026 Regente Feijó. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
